@@ -1,0 +1,236 @@
+/* frontend/css/style.css */
+/* Compiled from style.scss */
+
+/* Global styles */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Login container */
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .login-container .login-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+  }
+  .login-container .login-card h2 {
+    color: #333;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .login-container .login-card .form-group {
+    margin-bottom: 20px;
+  }
+  .login-container .login-card .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 500;
+  }
+  .login-container .login-card .form-group input,
+  .login-container .login-card .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  .login-container .login-card .form-group input:focus,
+  .login-container .login-card .form-group select:focus {
+    outline: none;
+    border-color: #0d6efd;
+  }
+  .login-container .login-card button {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  .login-container .login-card button:hover {
+    background: #0b5ed7;
+  }
+  .login-container .login-card .error-message {
+    color: #dc3545;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  /* Dashboard common styles */
+  .dashboard {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  }
+  .dashboard .navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px 0;
+  }
+  .dashboard .navbar .navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0d6efd;
+  }
+  .dashboard .navbar .user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .dashboard .navbar .user-info span {
+    color: #555;
+    font-weight: 500;
+  }
+  .dashboard .navbar .user-info .btn-logout {
+    padding: 8px 16px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .dashboard .navbar .user-info .btn-logout:hover {
+    background: #c82333;
+  }
+  .dashboard .dashboard-content {
+    padding: 30px;
+  }
+  .dashboard .stats-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .dashboard .stats-card h3 {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .dashboard .stats-card .value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+  }
+  .dashboard .stats-card .icon {
+    font-size: 40px;
+    color: #0d6efd;
+  }
+  .dashboard .table-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .dashboard .table-card h3 {
+    color: #333;
+    margin-bottom: 20px;
+  }
+  .dashboard .table-card table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .dashboard .table-card table th {
+    text-align: left;
+    padding: 12px;
+    background: #f8f9fa;
+    color: #555;
+    font-weight: 600;
+  }
+  .dashboard .table-card table td {
+    padding: 12px;
+    border-bottom: 1px solid #dee2e6;
+  }
+  .dashboard .table-card table tr:hover {
+    background: #f8f9fa;
+  }
+  .dashboard .warning-card {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  .dashboard .warning-card p {
+    margin: 0;
+    color: #856404;
+    font-weight: 500;
+  }
+  .dashboard .bank-zanaco {
+    background: #007bff;
+    color: white;
+  }
+  .dashboard .bank-fnb {
+    background: #28a745;
+    color: white;
+  }
+  
+  /* Process transaction form */
+  .transaction-form {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .transaction-form h4 {
+    margin-bottom: 15px;
+    color: #333;
+  }
+  .transaction-form .form-group {
+    margin-bottom: 15px;
+  }
+  .transaction-form .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+  }
+  .transaction-form .form-group input,
+  .transaction-form .form-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+  }
+  .transaction-form button {
+    padding: 10px 20px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .transaction-form button:hover {
+    background: #157347;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .dashboard-content {
+      padding: 15px;
+    }
+    .stats-card {
+      margin-bottom: 15px;
+    }
+    table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
